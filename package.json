@@ -1,0 +1,24 @@
+{
+  "name": "solana-trend-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@solana/pay": "^0.2.0",
+    "@solana/web3.js": "^1.98.4",
+    "axios": "^1.12.2",
+    "bignumber.js": "^9.0.0",
+    "dotenv": "^16.6.1",
+    "lowdb": "^5.1.0",
+    "node-telegram-bot-api": "^0.66.0",
+    "qrcode": "^1.5.1",
+    "telegraf": "^4.16.3"
+  },
+  "description": "",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
